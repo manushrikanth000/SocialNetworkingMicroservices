@@ -1,0 +1,12 @@
+com\social\postservice\repository\PostRepository.class
+com\social\postservice\service\PostService.class
+com\social\postservice\entity\Like.class
+com\social\postservice\repository\LikeRepository.class
+com\social\postservice\client\UserClient.class
+com\social\postservice\entity\Post.class
+com\social\postservice\controller\CommentController.class
+com\social\postservice\entity\Comment.class
+com\social\postservice\PostServiceApplication.class
+com\social\postservice\controller\PostController.class
+com\social\postservice\repository\CommentRepository.class
+com\social\postservice\controller\LikeController.class

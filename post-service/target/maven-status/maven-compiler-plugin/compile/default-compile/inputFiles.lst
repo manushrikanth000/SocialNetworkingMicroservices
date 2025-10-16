@@ -1,0 +1,12 @@
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\client\UserClient.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\controller\CommentController.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\controller\LikeController.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\controller\PostController.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\entity\Comment.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\entity\Like.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\entity\Post.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\PostServiceApplication.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\repository\CommentRepository.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\repository\LikeRepository.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\repository\PostRepository.java
+D:\social-media-microservices\post-service\src\main\java\com\social\postservice\service\PostService.java

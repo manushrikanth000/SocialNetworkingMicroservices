@@ -1,0 +1,3 @@
+com\social\chatservice\ChatServiceApplication.class
+com\social\chatservice\config\WebSocketConfig.class
+com\social\chatservice\handler\ChatWebSocketHandler.class
